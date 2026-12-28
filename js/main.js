@@ -298,6 +298,7 @@
         const publicationMarqueeTrack = document.getElementById('publication-marquee-track');
         const filterBtns = document.querySelectorAll('.filter-btn');
         const workItems = [
+            { id: 72, title: 'Whatchu Want Fo Chrimmuh (feat. DaBaby & Yung Miami)', director: 'Summer Walker', category: 'music-videos', categoryLabel: 'Music Video', image: 'assets/images/music-videos-summer-walker-whatchu-want-fo-chrimmuh.jpg', video: 'assets/videos/music-videos-summer-walker-whatchu-want-fo-chrimmuh.mp4', link: 'https://www.youtube.com/watch?v=8bu1XYGS2h8', releaseDate: '2026-12-18', date: 'Dec 2026' },
             { id: 71, title: 'Letter To My Mwah', director: 'Yung Miami', category: 'music-videos', categoryLabel: 'Music Video', image: 'assets/images/music-videos-yung-miami-letter-to-my-mwah.gif', video: null, link: 'https://www.youtube.com/watch?v=V_FONjgWzik', releaseDate: '2026-11-20', date: 'Nov 2026' },
             { id: 1, title: 'Back and Forth', director: 'Halle', category: 'music-videos', categoryLabel: 'Music Video', image: 'assets/images/music-videos-halle-back-and-forth.jpg', video: 'assets/videos/welcome-hero-video.mov', link: 'https://www.youtube.com/watch?v=XGEs3GE3-VY', releaseDate: '2025-02-14', date: 'Feb 2025' },
             { id: 2, title: 'Hello Bitch', director: 'Tyga', category: 'music-videos', categoryLabel: 'Music Video', image: 'assets/images/tyga-hello-bitch-preview.gif', video: null, link: 'https://www.youtube.com/watch?v=SFPHHni7rWs', releaseDate: '2024-06-07', date: 'Jun 2024' },
